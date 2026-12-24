@@ -1,30 +1,144 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My First Website</title>
+<title>Muhammad Nafeh | GIS Portfolio</title>
 <style>
-body {
-  background: #e8f4ff;
-  font-family: Arial;
-  text-align: center;
-  padding: 30px;
-}
-h1 { color: darkblue; }
-p { color: #444; }
-button {
-  background: darkblue;
-  color: white;
-  padding: 12px 25px;
-  border: none;
-  border-radius: 8px;
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#0b1520;color:#edf7f6;font-family:Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1100px,90%);margin:auto}
+header{background:#0b1520;border-bottom:1px solid #233b47;position:sticky;top:0;z-index:10}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0}
+.logo{font-size:21px;font-weight:800;color:#53e0bb}
+nav .links{display:flex;gap:16px;font-size:14px;color:#b8cbd2}
+.hero{padding:96px 0 72px;background:radial-gradient(ellipse at top right,#164b47,transparent 60%),#0b1520}
+.hero-inner{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center}
+.tag{color:#53e0bb;font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:bold}
+h1{font-size:clamp(38px,7vw,72px);line-height:1.05;margin:16px 0}
+h1 span{color:#53e0bb}
+h2{font-size:32px;margin:0 0 20px}
+h3{margin:10px 0 8px;font-size:20px}
+p{color:#a9bec7;margin:0 0 20px}
+.btn{display:inline-block;padding:13px 22px;border-radius:9px;background:#53e0bb;color:#0b1520;font-weight:bold;margin-right:8px;margin-bottom:10px}
+.btn.secondary{background:transparent;border:1px solid #53e0bb;color:#53e0bb}
+.visual{min-height:235px;border:1px solid #35616a;border-radius:22px;background:repeating-linear-gradient(0deg,transparent 0 39px,#29434b 40px),repeating-linear-gradient(90deg,transparent 0 39px,#29434b 40px),#112a35;display:grid;place-items:center;text-align:center;padding:24px}
+.initials{font-size:66px;font-weight:900;letter-spacing:-5px;color:#53e0bb}
+.visual small{color:#b8d1d2;font-size:13px;letter-spacing:2px}
+section{padding:64px 0;scroll-margin-top:66px}
+.alt{background:#101f2a}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#142a36;border:1px solid #28434f;border-radius:16px;padding:24px}
+.card .num{color:#53e0bb;font-size:14px;font-weight:bold}
+.badges{display:flex;flex-wrap:wrap;gap:10px}
+.badge{background:#142a36;border:1px solid #33505a;color:#d9ecea;padding:10px 16px;border-radius:30px}
+.contact{text-align:center;background:linear-gradient(120deg,#173c43,#142a36);border:1px solid #31535e;border-radius:20px;padding:40px 24px}
+footer{text-align:center;padding:28px;color:#829da8;font-size:13px;border-top:1px solid #233b47}
+@media(max-width:700px){
+ nav{flex-wrap:wrap;justify-content:center}
+ nav .links{gap:14px}
+ .hero{padding:60px 0}
+ .hero-inner,.grid{grid-template-columns:1fr}
+ .visual{min-height:180px}
+ section{padding:46px 0}
 }
 </style>
 </head>
 <body>
-<h1>Welcome to My Website</h1>
-<p>My name is Muhammad Nafeh.</p>
-<p>I am a GIS student.</p>
-<button onclick="alert('Welcome Nafeh!')">Click Me</button>
+
+<header>
+<nav class="wrap">
+<a class="logo" href="#home">NAFEH.</a>
+<div class="links">
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="wrap hero-inner">
+<div>
+<div class="tag">GIS • Remote Sensing • Geography</div>
+<h1>Muhammad<br><span>Nafeh.</span></h1>
+<p>GIS student exploring satellite imagery, spatial analysis and environmental change through geospatial technology.</p>
+<a class="btn" href="#projects">View My Projects</a>
+<a class="btn secondary" href="#contact">Connect</a>
+</div>
+<div class="visual">
+<div>
+<div class="initials">MN</div>
+<small>SPATIAL THINKING</small>
+</div>
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="wrap">
+<div class="tag">01 / About</div>
+<h2>Mapping a Better Future</h2>
+<p>I am a Geographic Information Systems student at the University of the Punjab, interested in remote sensing, environmental monitoring, and map-based research. I enjoy learning how satellite data and programming can help us understand real-world changes.</p>
+</div>
+</section>
+
+<section class="alt" id="skills">
+<div class="wrap">
+<div class="tag">02 / Expertise</div>
+<h2>Skills & Tools</h2>
+<div class="badges">
+<span class="badge">Google Earth Engine</span>
+<span class="badge">GIS Mapping</span>
+<span class="badge">Remote Sensing</span>
+<span class="badge">Landsat & Sentinel</span>
+<span class="badge">NDVI & LULC</span>
+<span class="badge">Terrain Analysis</span>
+<span class="badge">Python (Learning)</span>
+<span class="badge">HTML & CSS</span>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="wrap">
+<div class="tag">03 / Portfolio</div>
+<h2>Selected Projects</h2>
+<div class="grid">
+<article class="card">
+<div class="num">01 • Remote Sensing</div>
+<h3>Chiniot Land Cover Change</h3>
+<p>Exploring vegetation and land cover changes from 1993 to 2023 through satellite imagery.</p>
+</article>
+<article class="card">
+<div class="num">02 • Spatial Analysis</div>
+<h3>Chiniot & Quetta</h3>
+<p>Comparative terrain analysis using elevation, slope, hillshade and satellite data.</p>
+</article>
+<article class="card">
+<div class="num">03 • In Development</div>
+<h3>Punjab Pollution Monitor</h3>
+<p>A developing concept for comparing satellite-derived air pollution indicators across cities.</p>
+</article>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap contact">
+<div class="tag">04 / Contact</div>
+<h2>Let's Connect</h2>
+<p>Interested in GIS, remote sensing and new learning opportunities.</p>
+<a class="btn" href="https://github.com/minaiye18-bot" target="_blank" rel="noopener">Visit My GitHub</a>
+</div>
+</section>
+</main>
+
+<footer>© 2026 Muhammad Nafeh | GIS Portfolio</footer>
+
 </body>
 </html>
